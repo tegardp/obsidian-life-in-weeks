@@ -1,0 +1,133 @@
+/* Life Grid - 70 Tahun Usia Manusia */
+.life-grid .markdown-reading-view .markdown-preview-sizer {
+  max-width: 100%;
+}
+
+/* Legend */
+.life-grid .legend {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.life-grid .leg-lived,
+.life-grid .leg-current,
+.life-grid .leg-future {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  vertical-align: middle;
+  margin-right: 4px;
+  border: 1px solid #aaa;
+}
+.life-grid .leg-lived {
+  background-color: #2d6a4f;
+}
+.life-grid .leg-current {
+  background-color: #e63946;
+}
+.life-grid .leg-future {
+  background-color: #e8e8e8;
+}
+
+/* Table */
+.life-grid .life-table {
+  border-collapse: collapse;
+  margin: 0 auto;
+  table-layout: fixed;
+}
+.life-grid .life-table th,
+.life-grid .life-table td {
+  width: 13px !important;
+  min-width: 13px !important;
+  max-width: 13px !important;
+  height: 13px !important;
+  padding: 0 !important;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+/* Lived weeks - green */
+.life-grid .life-table td.lived {
+  background-color: #2d6a4f;
+  border: 1px solid #1b4332;
+}
+
+/* Current week - red */
+.life-grid .life-table td.current {
+  background-color: #e63946;
+  border: 1px solid #c1121f;
+}
+
+/* Future weeks - light gray */
+.life-grid .life-table td.future {
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+}
+
+/* Header cells */
+.life-grid .life-table th {
+  border: none;
+  font-size: 6px;
+  line-height: normal;
+  color: #888;
+  text-align: center;
+  height: auto !important;
+  background-color: transparent;
+}
+
+/* Row/column labels */
+.life-grid .life-table th.label,
+.life-grid .life-table td.label {
+  border: none;
+  width: 20px !important;
+  min-width: 20px !important;
+  max-width: 20px !important;
+  font-size: 7px;
+  line-height: normal;
+  color: #888;
+  text-align: right;
+  padding-right: 3px !important;
+  background-color: transparent;
+}
+
+/* Print-friendly */
+@media print {
+  .life-grid .markdown-reading-view .markdown-preview-sizer {
+    max-width: 100%;
+    padding: 0;
+  }
+  .life-grid .life-table th,
+  .life-grid .life-table td {
+    width: 10px !important;
+    min-width: 10px !important;
+    max-width: 10px !important;
+    height: 10px !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .life-grid .life-table td.lived {
+    background-color: #2d6a4f !important;
+  }
+  .life-grid .life-table td.current {
+    background-color: #e63946 !important;
+  }
+  .life-grid .life-table td.future {
+    background-color: #e8e8e8 !important;
+  }
+  .life-grid .leg-lived {
+    background-color: #2d6a4f !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .life-grid .leg-current {
+    background-color: #e63946 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .life-grid .leg-future {
+    background-color: #e8e8e8 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
